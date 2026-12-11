@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.5
+pandas>=2.0,<3  # en Windows la versión 3 quedaba bloqueada
+numpy>=1.26
+scikit-learn>=1.3
+httpx>=0.27
+pytest>=8.0
+matplotlib>=3.8
+jupyter
+rpds-py<2026  # lo usa jupyter; en Windows las versiones 2026 quedaban bloqueadas
